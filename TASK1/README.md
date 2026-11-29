@@ -66,7 +66,7 @@ Task1.exe
 **Linux:**
 
 ```bash
-./
+./Task1
 ```
 
 ## 💻 Available Commands
