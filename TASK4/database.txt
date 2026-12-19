@@ -1,0 +1,10 @@
+TABLE Studens
+END
+TABLE Students
+id=1;name=Ravi
+id=2;name=Rahul
+END
+TABLE marks
+id=1;marks=90
+id=2;marks=85
+END
